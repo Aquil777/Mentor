@@ -6,7 +6,7 @@ const mentors = [
   {
     id: 1,
     name: "Carlos Silva",
-    title: "Engenheiro de Software Sênior",
+    title: "Engenheiro de Software Sr",
     category: "TECNOLOGIA",
     categoryColor: "indigo",
     rating: 4.9,
