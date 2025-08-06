@@ -67,7 +67,7 @@ export default function MentorCard({ mentor }: { mentor: Mentor }) {
         <div className="flex justify-between items-start">
           <div>
             <h3 className="text-xl font-bold text-gray-800">{mentor.name}</h3>
-            <p className="text-gray-600">{mentor.title}</p>
+            <p className="text-gray-600 font-semibold">{mentor.title}</p>
           </div>
           <div className="flex items-center bg-yellow-50 px-2 py-1 rounded">
             <svg className="w-4 h-4 text-yellow-400 mr-1" fill="currentColor" viewBox="0 0 20 20">
