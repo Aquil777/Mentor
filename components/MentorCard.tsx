@@ -38,7 +38,7 @@ export default function MentorCard({ mentor }: { mentor: Mentor }) {
       className="mentor-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300 hover:cursor-pointer hover:transform hover:-translate-y-1 hover:shadow-lg "
       onClick={handleCardClick}
     >
-      <div className="relative overflow-hidden h-60">
+      <div className="relative overflow-hidden h-40">
         <Image
           src={mentor.image}
           alt={`Mentor de ${mentor.category}`}
